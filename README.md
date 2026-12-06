@@ -2,6 +2,10 @@
 
 > **Fork notice:** This fork is maintained by [@abarichello](https://github.com/abarichello) and is based on [dweremeichik/godot_autopoly_plugin](https://github.com/dweremeichik/godot_autopoly_plugin).
 
+## Triangulation completeness fix
+
+The upstream triangulation could leave parts of some concave Polygon2D meshes unfilled when it omitted required vertices or triangles. This fork triangulates the outer contour with Godot's `Geometry2D.triangulate_polygon()` and inserts any unused internal vertices into the resulting mesh, preventing gaps such as the incomplete fill found in the rolling-gate mask.
+
 ![Icon](https://raw.githubusercontent.com/dweremeichik/godot_autopoly_plugin/main/asset_lib/asset_lib_icon.png)
 
 Auto Polgon2D Triangulation is a plugin for the [Godot Engine](https://godotengine.org). 
