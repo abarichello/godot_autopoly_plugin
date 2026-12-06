@@ -1,5 +1,7 @@
 # Auto Polygon2D Triangulation
 
+> **Fork notice:** This fork is maintained by [@abarichello](https://github.com/abarichello) and is based on [dweremeichik/godot_autopoly_plugin](https://github.com/dweremeichik/godot_autopoly_plugin).
+
 ![Icon](https://raw.githubusercontent.com/dweremeichik/godot_autopoly_plugin/main/asset_lib/asset_lib_icon.png)
 
 Auto Polgon2D Triangulation is a plugin for the [Godot Engine](https://godotengine.org). 
